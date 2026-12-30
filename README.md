@@ -13,6 +13,8 @@ If you have access to the original raw sequencer output, then you can check the 
 
 If you do not have access to the original sequencer output, then you can request that someone in the lab with access copy or demultiplex the data for you.
 
+For Maxson and Braun Lab users generating data with the Adey Lab's sequencer, a [private repo here](https://github.com/maxsonBraunLab/adey_sequencer_data_retrieval) contains more info about data access.
+
 
 ### 2. Create file/folder structure
 
